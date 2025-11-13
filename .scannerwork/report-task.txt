@@ -1,0 +1,6 @@
+projectKey=parcial4_crud_python
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=parcial4_crud_python
+ceTaskId=486066f3-0173-4682-a763-321b39e4128e
+ceTaskUrl=http://localhost:9000/api/ce/task?id=486066f3-0173-4682-a763-321b39e4128e
